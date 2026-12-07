@@ -1,0 +1,2280 @@
+{
+  "base_60_global": {
+    "rate": 60,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_60_strict": {
+    "rate": 60,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_60_threshold": {
+    "rate": 60,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_120_global": {
+    "rate": 120,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_120_strict": {
+    "rate": 120,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_120_threshold": {
+    "rate": 120,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_180_global": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_180_strict": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_180_threshold": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_240_global": {
+    "rate": 240,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_240_strict": {
+    "rate": 240,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_240_threshold": {
+    "rate": 240,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_270_global": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_270_strict": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_270_threshold": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_300_global": {
+    "rate": 300,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_300_strict": {
+    "rate": 300,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_300_threshold": {
+    "rate": 300,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_360_global": {
+    "rate": 360,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_360_strict": {
+    "rate": 360,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "base_360_threshold": {
+    "rate": 360,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "equal_180_global": {
+    "rate": 180,
+    "shares": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "equal_180_strict": {
+    "rate": 180,
+    "shares": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "equal_180_threshold": {
+    "rate": 180,
+    "shares": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "skew_180_global": {
+    "rate": 180,
+    "shares": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "skew_180_strict": {
+    "rate": 180,
+    "shares": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "skew_180_threshold": {
+    "rate": 180,
+    "shares": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_180_0": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 0,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_180_2": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 2,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_180_8": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_240_0": {
+    "rate": 240,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 0,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_240_2": {
+    "rate": 240,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 2,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_240_8": {
+    "rate": 240,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_270_0": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 0,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_270_2": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 2,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "soft_270_8": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "fail_180_global": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "fail_180_strict": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "fail_180_threshold": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "batch_180": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 4,
+    "cv2": false
+  },
+  "lognorm_180": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": true
+  },
+  "both_180": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 4,
+    "cv2": true
+  },
+  "fail_270_global": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "fail_270_strict": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "fail_270_threshold": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "batch_270": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 4,
+    "cv2": false
+  },
+  "lognorm_270": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": true
+  },
+  "both_270": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 4,
+    "cv2": true
+  },
+  "probe_0.1": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.1,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "probe_1": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 1.0,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "probe_2": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 2.0,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "boundary_280_global": {
+    "rate": 280,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "boundary_280_threshold": {
+    "rate": 280,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "boundary_290_global": {
+    "rate": 290,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "boundary_290_threshold": {
+    "rate": 290,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "final_fail_0.1": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.1,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "final_fail_0.5": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": [
+      60,
+      90
+    ],
+    "batch": 1,
+    "cv2": false
+  },
+  "final_skew_180": {
+    "rate": 180,
+    "shares": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "final_batch_180": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 4,
+    "cv2": false
+  },
+  "final_lognorm_180": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 8,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": true
+  },
+  "long_270": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 360,
+    "warmup": 60,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "analytic": {
+    "rate": 48,
+    "shares": [
+      1,
+      0,
+      0
+    ],
+    "policy": "threshold",
+    "qsoft": 2,
+    "qmax": 2,
+    "channels": 4,
+    "servers": [
+      0
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0,
+      0,
+      0
+    ],
+    "deadline": null,
+    "period": 0.5,
+    "horizon": 360,
+    "warmup": 60,
+    "outage": null,
+    "batch": 1,
+    "cv2": false,
+    "exact": {
+      "reject_rate": 0.17483343390157516,
+      "util": 0.7921599034544878,
+      "queue": 0.5317850281172911,
+      "mean_ms": 93.42620412364367
+    }
+  },
+  "pilot_180_global": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "pilot_180_strict": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "pilot_180_threshold": {
+    "rate": 180,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "pilot_270_global": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "global",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "pilot_270_strict": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "strict",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  },
+  "pilot_270_threshold": {
+    "rate": 270,
+    "shares": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "policy": "threshold",
+    "qsoft": 4,
+    "qmax": 20,
+    "channels": 4,
+    "servers": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "service_mean": 0.08,
+    "rtt": [
+      0.002,
+      0.008,
+      0.04
+    ],
+    "deadline": 0.5,
+    "period": 0.5,
+    "horizon": 180,
+    "warmup": 30,
+    "outage": null,
+    "batch": 1,
+    "cv2": false
+  }
+}
