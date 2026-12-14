@@ -51,13 +51,16 @@ def save(fig, output_dir, name):
 
 def topology(output_dir):
     fig, ax = diagram(3.7)
-    box(ax, 7, 6.72, 5.9, .91, "Источники A1, A2, B1")
-    box(ax, 7, 5.03, 5.9, .91, "Логический балансировщик")
-    arrow(ax, (7,6.26),(7,5.49),"запрос и зона источника",(9.0,5.87))
+    sources = ((2.7, "A1"), (7, "A2"), (11.3, "B1"))
+    box(ax, 7, 5.03, 10.4, 0.91, "Логический балансировщик")
+    for x, zone in sources:
+        box(ax, x, 6.72, 3.2, 0.91, f"Источник {zone}")
+        arrow(ax, (x, 6.26), (x, 5.49))
+    ax.text(9.15, 5.87, "запрос и зона источника", ha="center", va="center", fontsize=8.8)
     ax.add_patch(Rectangle((.32,1.08),8.64,2.75,fill=False,linestyle="--",linewidth=1))
     ax.add_patch(Rectangle((9.22,1.08),4.45,2.75,fill=False,linestyle="--",linewidth=1))
     ax.text(.57,3.50,"Регион A",weight="bold",fontsize=10)
-    ax.text(9.47,3.50,"Регион B",weight="bold",fontsize=10)
+    ax.text(13.45, 3.50, "Регион B", ha="right", weight="bold", fontsize=10)
     for x, zone, one, two in [(2.48,"A1","A1.1","A1.2"),(6.76,"A2","A2.1","A2.2"),(11.44,"B1","B1.1","B1.2")]:
         box(ax,x,2.0,3.70,1.93,"")
         ax.text(x,2.50,"Зона "+zone,ha="center",va="center",weight="bold")
@@ -86,7 +89,7 @@ def components(output_dir):
 
 def states(output_dir):
     fig, ax = diagram(3.55)
-    for x,y,label,w in [(2,6.1,"Внешний\nприход",2.85),(7,6.1,"Прямая сеть",3.4),(12,6.1,"Очередь FIFO",3.0),
+    for x,y,label,w in [(2,6.1,"Балансировщик",2.85),(7,6.1,"Прямая сеть",3.4),(12,6.1,"Очередь FIFO",3.0),
                         (7,3.8,"Обслуживание",3.4),(7,1.8,"Обратная сеть",3.4),(12,1.8,"Успех",3.0),
                         (2,3.8,"Отказ в приёме",3.0)]:
         box(ax,x,y,w,.90,label,"round")
